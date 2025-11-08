@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at top, #2b1a14, #0f0d0c);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+    color: #f8e6c7; /* Warm cream tone */
+}
+
+.container {
+    text-align: center;
+    width: 80%;
+    max-width: 500px;
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(40, 30, 25, 0.65);
+    border: 1px solid rgba(255, 196, 140, 0.2);
+    box-shadow: 0px 10px 40px rgba(0,0,0,0.6);
+    animation: fadeIn 1s ease-in-out;
+}
+
+h1 {
+    color: #ffcc7a; /* Warm highlight */
+    letter-spacing: 1px;
+}
+
+.quote-box {
+    margin: 30px 0;
+    padding: 25px;
+    border-left: 4px solid #ffb84d; /* Warm amber highlight */
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 1.5;
+    min-height: 80px;
+    animation: popIn 0.6s ease-in-out;
+}
+
+.btn {
+    background: linear-gradient(135deg, #ffb84d, #e09a38);
+    color: #2b1a14;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0px 4px 15px rgba(255, 185, 90, 0.5);
+}
+
+.btn:hover {
+    transform: scale(1.07);
+    background: linear-gradient(135deg, #ffd38c, #ffb64f);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px);}
+    to   { opacity: 1; transform: translateY(0);}
+}
+
+@keyframes popIn {
+    from { opacity: 0; transform: scale(0.9);}
+    to   { opacity: 1; transform: scale(1);}
+}
